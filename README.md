@@ -1,0 +1,79 @@
+# Daybook — AI-Powered Workplace Productivity Assistant
+
+A single, integrated AI dashboard that helps professionals automate everyday workplace tasks: writing and summarizing email, researching topics, planning the workday, and getting quick answers from a chatbot — all in one platform.
+
+Built for the CAPACITI "AI-Powered Workplace Productivity Assistant" project.
+
+## Project Overview
+
+Daybook is one dashboard, not four separate tools. A left-hand sidebar switches between four AI-powered features that all share the same design system, input/output pattern, and responsible-AI disclaimer, so it reads as a single cohesive product rather than a bundle of demos.
+
+## Features
+
+**1. Smart Email Assistant**
+- Write a new email from rough notes, in a formal, friendly, or persuasive tone
+- Summarize a long email thread into bullet points, decisions, and action items
+
+**2. AI Research Assistant**
+- Paste an article or type a topic
+- Get a plain-language summary plus 3–5 practical recommendations for applying it at work
+
+**3. AI Task Planner**
+- Paste a raw task list
+- Get it turned into a prioritized, time-blocked schedule for today or the week
+
+**4. AI Chatbot**
+- A general-purpose workplace assistant for quick questions, with full conversation memory during the session
+
+## Tools Used
+
+| Tool | Purpose |
+|---|---|
+| **Lovable AI** | Scaffolding, building, and iterating on the app from a natural-language prompt |
+| **Anthropic Claude API** (`claude-sonnet-4-6`) | Powers all four AI features — email, research, planning, chat |
+| **ChatGPT** | Used for prompt drafting/refinement and troubleshooting during development |
+| **React** | Front-end UI framework |
+| **lucide-react** | Icon set used throughout the interface |
+| **Google Fonts** (Space Grotesk, Inter, IBM Plex Mono) | Typography |
+| **GitHub** | Version control and project submission |
+
+**Prompt engineering approach:** each feature has its own dedicated system prompt tuned to a specific task (drafting vs. summarizing vs. scheduling vs. open conversation) instead of one generic prompt reused everywhere. This keeps outputs on-task and reduces irrelevant or overconfident responses.
+
+## UI/UX Design
+
+- **Layout** — fixed left sidebar for navigation, single-column content area per feature, so the whole app reads as one dashboard rather than four separate pages
+- **Color palette** — ink navy (`#12203A`) sidebar, warm paper (`#F6F5F0`) content background, teal accent (`#2B8C7E`) for actions, amber (`#E8A33D`) as a small highlight — a professional, non-default SaaS look
+- **Typography** — Space Grotesk for headings (distinct, modern character), Inter for body text and inputs (readability), IBM Plex Mono for labels/eyebrows (a "data" feel for a productivity tool)
+- **Signature detail** — a thin gradient timeline in the sidebar (amber → teal → navy) with a dot marking the current time of day, tying the "workday" concept into the interface itself
+- **Interaction states** — loading spinners while the AI responds, copy-to-clipboard on outputs, disabled buttons until there's input, so the app never feels stuck or ambiguous
+- **Responsive design** — sidebar collapses to a horizontal bar on mobile widths (≤720px); content padding and spacing scale down for small screens
+- **Consistency** — every feature panel follows the same input → generate → editable output pattern, with the same disclaimer placement, so the product feels cohesive rather than bolted together
+
+## Setup Instructions
+
+1. Clone this repository
+   ```
+   git clone https://github.com/<your-username>/AI-Productivity-Assistant.git
+   ```
+2. Open the project in [Lovable](https://lovable.dev) or your local React environment
+3. Add your Anthropic API key as an environment variable (never commit it to the repo)
+4. Run the app:
+   ```
+   npm install
+   npm run dev
+   ```
+
+## Responsible AI Practices
+
+- Every feature shows a visible disclaimer: AI-generated output should be reviewed before it's sent or acted on
+- The chatbot and other features do not store or transmit personal data beyond the current session
+- Prompts are scoped narrowly to each task to reduce irrelevant or overconfident responses
+- Outputs are always editable — nothing is auto-sent
+
+## Team Members
+
+- [Your name here]
+
+## Evaluation Focus (per project brief)
+
+Problem relevance · Prompt engineering quality · Functionality · Innovation · Responsible AI practices · Presentation quality
