@@ -1,5 +1,7 @@
 # Daybook — AI-Powered Workplace Productivity Assistant
 
+**🔗 Live app:** [workmate-co-pilot.lovable.app](https://workmate-co-pilot.lovable.app)
+
 A single, integrated AI dashboard that helps professionals automate everyday workplace tasks: writing and summarizing email, researching topics, planning the workday, and getting quick answers from a chatbot — all in one platform.
 
 Built for the CAPACITI "AI-Powered Workplace Productivity Assistant" project.
@@ -51,6 +53,11 @@ Daybook is one dashboard, not four separate tools. A left-hand sidebar switches 
 
 ## Setup Instructions
 
+**Quickest way to view it:** open the live app — no setup required.
+👉 [https://workmate-co-pilot.lovable.app](https://workmate-co-pilot.lovable.app)
+
+**To run it locally / edit the code instead:**
+
 1. Clone this repository
    ```
    git clone https://github.com/<your-username>/AI-Productivity-Assistant.git
@@ -72,7 +79,7 @@ Daybook is one dashboard, not four separate tools. A left-hand sidebar switches 
 
 ## Team Members
 
-- [Your name here]
+- Thapelo Kenneth Tlhomelang
 
 ## Evaluation Focus (per project brief)
 
