@@ -8,9 +8,13 @@ Built for the CAPACITI "AI-Powered Workplace Productivity Assistant" project.
 
 ## Project Overview
 
-Daybook is one dashboard, not four separate tools. A left-hand sidebar switches between four AI-powered features that all share the same design system, input/output pattern, and responsible-AI disclaimer, so it reads as a single cohesive product rather than a bundle of demos.
+Daybook is one dashboard, not four separate tools. A Home view gives a quick read on the day, and a left-hand sidebar switches between four AI-powered features that all share the same design system, input/output pattern, and responsible-AI disclaimer, so it reads as a single cohesive product rather than a bundle of demos.
 
 ## Features
+
+**Home Dashboard**
+- Landing view with a light/dark mode toggle for the whole app
+- Widget cards summarizing session activity for each feature, with quick links to jump straight in
 
 **1. Smart Email Assistant**
 - Write a new email from rough notes, in a formal, friendly, or persuasive tone
@@ -43,7 +47,8 @@ Daybook is one dashboard, not four separate tools. A left-hand sidebar switches 
 
 ## UI/UX Design
 
-- **Layout** — fixed left sidebar for navigation, single-column content area per feature, so the whole app reads as one dashboard rather than four separate pages
+- **Layout** — fixed left sidebar for navigation, a Home dashboard, and a single-column content area per feature, so the whole app reads as one product rather than four separate pages
+- **Theming** — a sun/moon toggle switches the entire app between a light theme (warm paper background) and a dark theme (deep navy background), keeping the teal and amber accents consistent in both
 - **Color palette** — ink navy (`#12203A`) sidebar, warm paper (`#F6F5F0`) content background, teal accent (`#2B8C7E`) for actions, amber (`#E8A33D`) as a small highlight — a professional, non-default SaaS look
 - **Typography** — Space Grotesk for headings (distinct, modern character), Inter for body text and inputs (readability), IBM Plex Mono for labels/eyebrows (a "data" feel for a productivity tool)
 - **Signature detail** — a thin gradient timeline in the sidebar (amber → teal → navy) with a dot marking the current time of day, tying the "workday" concept into the interface itself
@@ -60,7 +65,7 @@ Daybook is one dashboard, not four separate tools. A left-hand sidebar switches 
 
 1. Clone this repository
    ```
-   git clone https://github.com/<your-username>/AI-Productivity-Assistant.git
+   git clone https://github.com/kenneththapelo29/DayBook-AI-Powered-Production-Assisstant.git
    ```
 2. Open the project in [Lovable](https://lovable.dev) or your local React environment
 3. Add your Anthropic API key as an environment variable (never commit it to the repo)
